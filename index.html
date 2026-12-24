@@ -21,7 +21,7 @@
   }
   * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif; }
   body { background-color: var(--bg); color: var(--text-main); line-height: 1.6; padding: 24px; }
-  .container { max-width: 1240px; margin: 0 auto; }
+  .container { max-width: 1280px; margin: 0 auto; }
 
   .header { background: linear-gradient(135deg, var(--primary) 0%, #004080 100%); color: #fff; padding: 30px 36px; border-radius: 16px; margin-bottom: 24px; box-shadow: 0 10px 24px rgba(0,37,84,0.14); }
   .header-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 16px; }
@@ -44,28 +44,29 @@
   .section-title { font-size: 18px; font-weight: 700; color: var(--primary); margin: 30px 0 14px; display: flex; align-items: center; gap: 8px; }
   .section-title::before { content: ''; display: inline-block; width: 5px; height: 19px; background: var(--secondary); border-radius: 3px; }
 
-  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin-bottom: 18px; }
-  .kpi-card { background: var(--card-bg); padding: 20px; border-radius: 14px; border: 1px solid var(--border); box-shadow: 0 2px 8px rgba(0,0,0,0.03); }
+  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; margin-bottom: 18px; }
+  .kpi-card { background: var(--card-bg); padding: 18px 20px; border-radius: 14px; border: 1px solid var(--border); box-shadow: 0 2px 8px rgba(0,0,0,0.03); }
   .kpi-card.highlight { border-left: 4px solid var(--secondary); background: linear-gradient(to right, #f8fbff, #ffffff); }
-  .kpi-label { font-size: 12.5px; color: var(--text-sub); font-weight: 600; margin-bottom: 6px; }
-  .kpi-value { font-size: 22px; font-weight: 800; color: var(--primary); margin-bottom: 4px; }
-  .kpi-sub { font-size: 12px; color: var(--text-sub); }
+  .kpi-label { font-size: 12px; color: var(--text-sub); font-weight: 600; margin-bottom: 6px; }
+  .kpi-value { font-size: 21px; font-weight: 800; color: var(--primary); margin-bottom: 4px; }
+  .kpi-sub { font-size: 11.5px; color: var(--text-sub); }
 
-  .top3-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 20px; }
-  @media (max-width: 960px) { .top3-grid { grid-template-columns: 1fr; } }
-  .top3-card { background: var(--card-bg); padding: 20px; border-radius: 14px; border: 1px solid var(--border); box-shadow: 0 2px 8px rgba(0,0,0,0.03); }
-  .top3-card h3 { font-size: 15px; font-weight: 700; color: var(--primary); margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; }
-  .top3-card h3 span { font-size: 11px; color: var(--text-sub); font-weight: 600; }
-  .top3-item { padding: 10px 0; border-bottom: 1px dashed var(--border); display: flex; align-items: flex-start; gap: 10px; }
-  .top3-item:last-child { border-bottom: none; padding-bottom: 0; }
-  .rank-badge { width: 24px; height: 24px; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 800; flex-shrink: 0; color: #fff; }
+  .top5-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-bottom: 20px; }
+  @media (max-width: 960px) { .top5-grid { grid-template-columns: 1fr; } }
+  .top5-card { background: var(--card-bg); padding: 20px; border-radius: 14px; border: 1px solid var(--border); box-shadow: 0 2px 8px rgba(0,0,0,0.03); }
+  .top5-card h3 { font-size: 15px; font-weight: 700; color: var(--primary); margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+  .top5-card h3 span { font-size: 11px; color: var(--text-sub); font-weight: 600; }
+  .top5-item { padding: 9px 0; border-bottom: 1px dashed var(--border); display: flex; align-items: flex-start; gap: 10px; }
+  .top5-item:last-child { border-bottom: none; padding-bottom: 0; }
+  .rank-badge { width: 22px; height: 22px; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 11.5px; font-weight: 800; flex-shrink: 0; color: #fff; margin-top: 2px; }
   .rank-1 { background: #002554; }
   .rank-2 { background: #0073cf; }
-  .rank-3 { background: #64748b; }
-  .top3-info { flex: 1; min-width: 0; }
-  .top3-name { font-size: 13px; font-weight: 700; color: var(--text-main); margin-bottom: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .top3-meta { font-size: 11.5px; color: var(--text-sub); }
-  .top3-val { font-size: 14px; font-weight: 800; color: var(--primary); text-align: right; white-space: nowrap; }
+  .rank-3 { background: #00a8e8; }
+  .rank-4, .rank-5 { background: #64748b; }
+  .top5-info { flex: 1; min-width: 0; }
+  .top5-name { font-size: 13px; font-weight: 700; color: var(--text-main); margin-bottom: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .top5-meta { font-size: 11px; color: var(--text-sub); }
+  .top5-val { font-size: 13.5px; font-weight: 800; color: var(--primary); text-align: right; white-space: nowrap; }
 
   .card { background: var(--card-bg); padding: 22px; border-radius: 14px; border: 1px solid var(--border); box-shadow: 0 2px 8px rgba(0,0,0,0.03); margin-bottom: 20px; }
   .card h3 { font-size: 15.5px; font-weight: 700; margin-bottom: 14px; color: var(--text-main); }
@@ -74,10 +75,10 @@
   @media (max-width: 900px) { .grid-2 { grid-template-columns: 1fr; } }
 
   .table-wrap { overflow-x: auto; }
-  table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: right; }
-  th { background: #f1f5f9; color: var(--text-main); font-weight: 700; padding: 10px 12px; border-bottom: 2px solid var(--border); white-space: nowrap; }
-  td { padding: 10px 12px; border-bottom: 1px solid var(--border); white-space: nowrap; }
-  th:first-child, td:first-child, th:nth-child(2), td:nth-child(2), th:nth-child(3), td:nth-child(3) { text-align: left; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; text-align: right; }
+  th { background: #f1f5f9; color: var(--text-main); font-weight: 700; padding: 10px 10px; border-bottom: 2px solid var(--border); white-space: nowrap; }
+  td { padding: 10px 10px; border-bottom: 1px solid var(--border); white-space: nowrap; }
+  th:first-child, td:first-child, th:nth-child(2), td:nth-child(2), th:nth-child(3), td:nth-child(3), th:nth-child(4), td:nth-child(4) { text-align: left; }
   tr:hover { background-color: #f8fafc; }
   tr.total-row { background-color: #eff6ff; font-weight: 700; color: var(--primary); }
 
@@ -87,11 +88,13 @@
   .hm-sub { display: block; font-size: 11px; font-weight: 500; opacity: 0.85; margin-top: 2px; }
   .hm-empty { color: #94a3b8; background: #f8fafc; font-weight: 400; }
 
-  .tag { display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 11px; font-weight: 600; }
+  .tag { display: inline-block; padding: 2px 7px; border-radius: 6px; font-size: 10.5px; font-weight: 600; }
   .tag-green { background: #d1fae5; color: #065f46; }
   .tag-blue { background: #dbeafe; color: #1e40af; }
   .tag-red { background: #fee2e2; color: #991b1b; }
   .tag-amber { background: #fef3c7; color: #92400e; }
+  .tag-purple { background: #ede9fe; color: #5b21b6; }
+  .tag-gray { background: #f1f5f9; color: #475569; }
 
   .summary-card { background: var(--card-bg); padding: 24px 28px; border-radius: 14px; border: 1px solid var(--border); border-left: 5px solid var(--primary); box-shadow: 0 2px 8px rgba(0,0,0,0.03); }
   .summary-card ul { padding-left: 20px; font-size: 14px; color: #334155; }
@@ -121,7 +124,7 @@
           <button class="month-btn" data-month="8">8월</button>
           <button class="month-btn" data-month="6">6월</button>
         </div>
-        <div class="july-note">7월 미집행</div>
+        <div class="july-note">7월 미집행 (추후 반영 예정)</div>
       </div>
     </div>
     <div class="meta-info">
@@ -136,22 +139,22 @@
   <div class="section-title" id="sec1-title">1. 핵심 성과 요약 (GA4 기준)</div>
   <div class="kpi-grid" id="kpi-grid"></div>
 
-  <!-- Section: TOP 3 (Visible in 'all' view) -->
-  <div id="top3-section">
-    <div class="section-title">2. 누적 TOP 3 캠페인 (6~11월, 총 17건)</div>
-    <div class="top3-grid" id="top3-grid"></div>
+  <!-- Section: TOP 5 (Visible in 'all' view) -->
+  <div id="top5-section">
+    <div class="section-title">2. 누적 TOP 5 캠페인 (6~11월, 총 17건)</div>
+    <div class="top5-grid" id="top5-grid"></div>
   </div>
 
-  <!-- Section: Monthly Trend + Type Comparison (Visible in 'all' view) -->
+  <!-- Section: Monthly Trend + Type/Format Comparison (Visible in 'all' view) -->
   <div id="all-charts-section" class="grid-2">
     <div class="card">
-      <h3>월별 GA 전환수(건) · 평균 열람율(%) 추이</h3>
+      <h3>월별 평균 열람율(%) · 클릭률(CTR, %) 추이</h3>
       <canvas id="trendChart" height="200"></canvas>
     </div>
     <div class="card">
-      <h3>전체 발송(15원) vs 타깃 발송(20원) 효율 비교</h3>
-      <canvas id="typeChart" height="200"></canvas>
-      <p class="footnote">* 전체 15원(8건): 평균 열람율 53.49%, GA ROAS 1,636.7% / 타깃 20원(9건): 평균 열람율 <strong>61.61%</strong>, GA ROAS <strong>2,361.0%</strong></p>
+      <h3>포맷별 성과 비교 (커머셜형 vs 피드형 vs 카탈로그형)</h3>
+      <canvas id="formatChart" height="200"></canvas>
+      <p class="footnote">* <strong>커머셜형(6건):</strong> 열람율 54.3% · CTR <strong>17.3%</strong> · GA ROAS <strong>2,448.2%</strong> / <strong>피드형(10건):</strong> 열람율 <strong>58.6%</strong> · CTR 16.8% · GA ROAS 1,689.2%</p>
     </div>
   </div>
 
@@ -164,17 +167,16 @@
           <thead>
             <tr>
               <th>발송일시</th>
-              <th>구분</th>
+              <th>구분 / 포맷</th>
               <th>광고 소재명</th>
+              <th>주요 상품 내용</th>
               <th>발송수</th>
-              <th>열람수</th>
-              <th>열람율</th>
+              <th>열람수 (열람율)</th>
               <th>클릭수 (CTR)</th>
               <th>발송비용(VAT-)</th>
               <th>GA 전환수</th>
-              <th>GA CPA</th>
-              <th>GA 객단가</th>
               <th>GA 전환매출</th>
+              <th>GA 객단가</th>
               <th>GA ROAS</th>
             </tr>
           </thead>
@@ -185,11 +187,11 @@
     </div>
   </div>
 
-  <!-- Section: Weekday & Time Open Rate -->
-  <div class="section-title" id="sec3-title">4. 요일별 / 시간대별 열람율 분석</div>
+  <!-- Section: Weekday & Time Open Rate & Click Rate -->
+  <div class="section-title" id="sec3-title">3. 요일별 / 시간대별 열람율 및 클릭률(CTR) 분석</div>
   <div class="grid-2">
     <div class="card">
-      <h3 id="weekday-chart-title">요일별 열람율(%) 비교</h3>
+      <h3 id="weekday-chart-title">요일별 열람율(%) · 클릭률(CTR, %) 비교</h3>
       <canvas id="weekdayChart" height="190"></canvas>
       <div class="table-wrap" style="margin-top: 14px;">
         <table>
@@ -198,8 +200,8 @@
               <th>요일</th>
               <th>건수</th>
               <th>발송수</th>
-              <th>열람수</th>
-              <th>열람율</th>
+              <th>열람수 (열람율)</th>
+              <th>클릭수 (CTR)</th>
             </tr>
           </thead>
           <tbody id="weekday-tbody"></tbody>
@@ -208,7 +210,7 @@
     </div>
 
     <div class="card">
-      <h3 id="time-chart-title">발송 시간대별 열람율(%) 비교</h3>
+      <h3 id="time-chart-title">발송 시간대별 열람율(%) · 클릭률(CTR, %) 비교</h3>
       <canvas id="timeChart" height="190"></canvas>
       <div class="table-wrap" style="margin-top: 14px;">
         <table>
@@ -217,8 +219,8 @@
               <th>발송 시간</th>
               <th>건수</th>
               <th>발송수</th>
-              <th>열람수</th>
-              <th>열람율</th>
+              <th>열람수 (열람율)</th>
+              <th>클릭수 (CTR)</th>
             </tr>
           </thead>
           <tbody id="time-tbody"></tbody>
@@ -253,51 +255,56 @@
           <thead>
             <tr>
               <th>발송 유형</th>
+              <th>대표 포맷</th>
               <th>대표 과거 사례 (6~11월 실측)</th>
               <th>권장 요일</th>
               <th>권장 시간대</th>
-              <th>권장 단가</th>
+              <th>권장 구분</th>
               <th>선정 근거 (데이터 팩트)</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td><strong>① 고단가 · 테마형</strong><br><span style="font-size:11.5px;color:#64748b;">비즈니스, 유럽, 크루즈, 전세기</span></td>
-              <td>08.20 비즈니스 (열람 66.3%, ROAS 8,283%)<br>09.30 유럽 크리스마스 (열람 67.5%, ROAS 5,477%)</td>
+              <td><span class="tag tag-purple">피드형</span> / <span class="tag tag-blue">커머셜형</span></td>
+              <td>08.20 비즈니스 (열람 66.3%, CTR 36.0%, ROAS 8,283%)<br>09.30 유럽 크리스마스 (열람 67.5%, ROAS 5,477%)</td>
               <td><strong>수·목요일</strong></td>
               <td><strong>19:00 ~ 20:00</strong></td>
-              <td><span class="tag tag-amber">타깃 20원</span></td>
+              <td><span class="tag tag-amber">타깃</span></td>
               <td>동반자 상의 후 결제하는 상품 특성상 저녁 타깃 발송(5건)이 GA 매출 2.17억 원(ROAS 3,213%)으로 최고 효율 기록</td>
             </tr>
             <tr>
               <td><strong>② 탐색 · 큐레이션형</strong><br><span style="font-size:11.5px;color:#64748b;">버킷리스트, 신규 전세기, 다품종 기획전</span></td>
-              <td>11.07 버킷리스트 (열람 65.9%, CTR 27.1%)<br>10.06 이집트 전세기 (열람 63.7%)</td>
+              <td><span class="tag tag-purple">피드형</span></td>
+              <td>11.07 버킷리스트 (열람 65.9%, CTR 27.1%)<br>10.06 이집트 전세기 (열람 63.7%, CTR 15.9%)</td>
               <td><strong>화·토요일</strong></td>
               <td><strong>14:00 ~ 16:30</strong></td>
-              <td><span class="tag tag-amber">타깃 20원</span></td>
-              <td>오후 시간대(3건) 평균 열람율 64.95%, CTR 21.85%로 탐색·클릭 유입에 가장 강점 (최저 CPC 140.9원)</td>
+              <td><span class="tag tag-amber">타깃</span></td>
+              <td>오후 시간대(3건) 평균 열람율 64.95%, CTR 21.85%로 탐색·클릭 유입에 가장 강점</td>
             </tr>
             <tr>
               <td><strong>③ 대형 종합 특가형</strong><br><span style="font-size:11.5px;color:#64748b;">블프, 얼리버드, 홈쇼핑, 창립기념</span></td>
+              <td><span class="tag tag-blue">커머셜형</span></td>
               <td>08.26 홈쇼핑 HIT (전환 13건, ROAS 3,506%)<br>11.23 블프 (전환 10건, CPA 24.9만 원)</td>
               <td><strong>월·수·목요일</strong></td>
               <td><strong>17:00 ~ 20:00</strong></td>
-              <td><span class="tag tag-green">전체 15원</span></td>
-              <td>전체 발송 모수(16.6만 명) 기반 전환 볼륨 확보에 유리. 17:00(퇴근전후)와 19~20:00(저녁)에서 실질 전환 집중</td>
+              <td><span class="tag tag-green">전체</span></td>
+              <td>전체 발송 모수(16.6만 명) 기반 전환 볼륨 확보에 유리. 커머셜형 평균 ROAS 2,448.2%로 피드형(1,689.2%) 대비 우위</td>
             </tr>
             <tr>
-              <td><strong>④ 축소 · 개선 필요</strong><br><span style="font-size:11.5px;color:#64748b;">오전 발송 / 단일 휴양지 할인</span></td>
-              <td>09.19 괌 (열람 51.8%, ROAS 406%)<br>11.10 괌 (열람 53.7%, ROAS 75.8%)</td>
+              <td><strong>④ 축소 · 개선 필요</strong><br><span style="font-size:11.5px;color:#64748b;">오전 발송 / 대양주·괌 프로모션</span></td>
+              <td>-</td>
+              <td>09.19 대양주 (열람 51.8%, CTR 10.9%, ROAS 406%)<br>11.10 괌 (열람 53.7%, CTR 7.0%, ROAS 75.8%)</td>
               <td><strong>지양</strong></td>
               <td><strong>11:00 ~ 12:00</strong></td>
               <td>-</td>
-              <td>오전/점심(5건) 평균 열람율 53.10%, GA ROAS 1,231%로 최하위. 단일 휴양지 단순 할인 단독 발송 시 효율 급락</td>
+              <td>오전/점심(5건) 평균 열람율 53.10%, GA ROAS 1,231%로 최하위. 대양주(09.19)·괌(11.10) 모두 평균 대비 효율 저조</td>
             </tr>
           </tbody>
         </table>
       </div>
       <p class="footnote">
-        * <strong>분석 한계 참고:</strong> 6~11월 총 17건 데이터 기준이며, 금요일(1건)·퇴근전후 17시(1건) 등 표본이 적은 구간은 추가 A/B 테스트로 재현성을 검증할 필요가 있습니다.
+        * <strong>분석 한계 참고:</strong> 6~11월 총 17건 데이터 기준이며, 금요일(1건)·퇴근전후 17시(1건)·카탈로그형(1건) 등 표본이 적은 구간은 추가 테스트로 재현성을 검증할 필요가 있습니다.
       </p>
     </div>
   </div>
@@ -311,15 +318,15 @@ const monthlyData = {
     "subtitle": "분석 기간: 2026.06.01 ~ 2026.06.30 (총 3건 발송)",
     "label": "6월",
     "items": [
-      { "dt": "06.01 (월) 12:00", "day": "월", "time": "12:00", "bucket": "오전/점심 (11~12시)", "type": "전체 15원", "tagClass": "tag-green", "name": "유류할증료 DOWN! 다시 떠날 기회", "sends": 168382, "imp": 92280, "open": 54.80, "clk": 13392, "ctr": 14.51, "cost": 2525730, "gaConv": 7, "gaRev": 37570843 },
-      { "dt": "06.23 (화) 11:00", "day": "화", "time": "11:00", "bucket": "오전/점심 (11~12시)", "type": "전체 15원", "tagClass": "tag-green", "name": "이 가격에 크루즈⁉️ 다신 없을 특가", "sends": 168219, "imp": 89842, "open": 53.41, "clk": 13830, "ctr": 15.39, "cost": 2523285, "gaConv": 4, "gaRev": 29658595 },
-      { "dt": "06.27 (토) 11:00", "day": "토", "time": "11:00", "bucket": "오전/점심 (11~12시)", "type": "전체 15원", "tagClass": "tag-green", "name": "앵콜특가 야-호✌ 홈쇼핑 특가 그대로!", "sends": 167935, "imp": 84086, "open": 50.07, "clk": 13084, "ctr": 15.56, "cost": 2519025, "gaConv": 10, "gaRev": 17125003 }
+      { "dt": "06.01 (월) 12:00", "day": "월", "time": "12:00", "bucket": "오전/점심 (11~12시)", "type": "전체", "format": "피드형", "tagClass": "tag-green", "name": "유류할증료 DOWN! 다시 떠날 기회", "prod": "일본 소도시 모음", "sends": 168382, "imp": 92280, "open": 54.80, "clk": 13392, "ctr": 14.51, "cost": 2525730, "gaConv": 7, "gaRev": 37570843 },
+      { "dt": "06.23 (화) 11:00", "day": "화", "time": "11:00", "bucket": "오전/점심 (11~12시)", "type": "전체", "format": "피드형", "tagClass": "tag-green", "name": "이 가격에 크루즈⁉️ 다신 없을 특가", "prod": "크루즈 베스트 상품", "sends": 168219, "imp": 89842, "open": 53.41, "clk": 13830, "ctr": 15.39, "cost": 2523285, "gaConv": 4, "gaRev": 29658595 },
+      { "dt": "06.27 (토) 11:00", "day": "토", "time": "11:00", "bucket": "오전/점심 (11~12시)", "type": "전체", "format": "커머셜형", "tagClass": "tag-green", "name": "앵콜특가 야-호✌ 홈쇼핑 특가 그대로!", "prod": "홈쇼핑 방영 상품 취합", "sends": 167935, "imp": 84086, "open": 50.07, "clk": 13084, "ctr": 15.56, "cost": 2519025, "gaConv": 10, "gaRev": 17125003 }
     ],
-    "footnote": "* <strong>성과 해석 참고:</strong> 6월 3건 모두 전체 발송(15원)으로 진행되었습니다. <code>06.27 홈쇼핑 앵콜</code>은 객단가(171만 원)가 낮아 ROAS(679.8%)는 상대적으로 낮았으나, 전환 <strong>10건(전체의 47.6%)</strong>을 만들며 가장 많은 모객 볼륨을 기록했습니다.",
+    "footnote": "* <strong>성과 해석 참고:</strong> 6월 3건 모두 전체 발송으로 진행되었습니다. <code>06.27 홈쇼핑 앵콜(커머셜형)</code>은 전환 <strong>10건(전체의 47.6%)</strong>을 만들며 가장 많은 모객 볼륨을 기록했습니다.",
     "summary": [
-      "<strong>전체 성과 요약:</strong> 6월 총 3건(전체 15원, 비용 7,568,040원) 기준, 평균 열람율 <strong>52.76%</strong>, 클릭률 <strong>15.14%</strong>, GA4 직접 예약 <strong>21건</strong>, 전환 매출 <strong>8,435만 원(GA ROAS 1,114.6%)</strong>을 기록했습니다.",
-      "<strong>전환 볼륨 견인:</strong> <code>06.27 홈쇼핑 앵콜</code>이 전환 <strong>10건(CPA 25.2만 원)</strong>으로 가장 높은 모객 효율을 보였습니다.",
-      "<strong>매출 견인:</strong> <code>06.01 유류할증료 DOWN</code>이 전환 7건, GA 매출 <strong>3,757만 원(ROAS 1,487.5%)</strong>으로 가장 큰 매출 비중을 차지했습니다.",
+      "<strong>전체 성과 요약:</strong> 6월 총 3건(전체, 비용 7,568,040원) 기준, 평균 열람율 <strong>52.76%</strong>, 클릭수 <strong>40,306건(CTR 15.14%)</strong>, GA4 직접 예약 <strong>21건</strong>, 전환 매출 <strong>8,435만 원(GA ROAS 1,114.6%)</strong>을 기록했습니다.",
+      "<strong>전환 볼륨 견인:</strong> <code>06.27 홈쇼핑 앵콜(커머셜형)</code>이 전환 <strong>10건(CPA 25.2만 원)</strong>으로 가장 높은 모객 효율을 보였습니다.",
+      "<strong>매출 견인:</strong> <code>06.01 일본 소도시 모음(피드형)</code>이 전환 7건, GA 매출 <strong>3,757만 원(ROAS 1,487.5%)</strong>으로 가장 큰 매출 비중을 차지했습니다.",
       "<strong>요일·시간대 특이사항:</strong> 3건 모두 오전/점심(11:00~12:00)에 발송되었으며, 열람율은 <code>월요일 12:00(54.80%)</code> > <code>화요일 11:00(53.41%)</code> > <code>토요일 11:00(50.07%)</code> 순이었습니다."
     ]
   },
@@ -328,17 +335,17 @@ const monthlyData = {
     "subtitle": "분석 기간: 2026.08.01 ~ 2026.08.31 (총 4건 발송)",
     "label": "8월",
     "items": [
-      { "dt": "08.05 (수) 19:00", "day": "수", "time": "19:00", "bucket": "저녁 (19~20시)", "type": "타깃 20원", "tagClass": "tag-amber", "name": "미국 빅매치! 직관 투어 끝판왕🔥", "sends": 24187, "imp": 12118, "open": 50.10, "clk": 493, "ctr": 4.07, "cost": 483740, "gaConv": 1, "gaRev": 2798000 },
-      { "dt": "08.14 (금) 11:00", "day": "금", "time": "11:00", "bucket": "오전/점심 (11~12시)", "type": "전체 15원", "tagClass": "tag-green", "name": "65주년 기념🎉 역대급 선물 도착!", "sends": 167358, "imp": 91496, "open": 54.67, "clk": 18877, "ctr": 20.63, "cost": 2510370, "gaConv": 23, "gaRev": 50592600 },
-      { "dt": "08.20 (목) 19:00", "day": "목", "time": "19:00", "bucket": "저녁 (19~20시)", "type": "타깃 20원", "tagClass": "tag-amber", "name": "완벽한 편안함, 비즈니스로 떠나자👑", "sends": 76438, "imp": 50650, "open": 66.26, "clk": 18253, "ctr": 36.04, "cost": 1528760, "gaConv": 12, "gaRev": 126628000 },
-      { "dt": "08.26 (수) 17:00", "day": "수", "time": "17:00", "bucket": "퇴근전후 (17시)", "type": "전체 15원", "tagClass": "tag-green", "name": "🔥홈쇼핑 HIT🔥 마지막 특가 기회", "sends": 166990, "imp": 86272, "open": 51.66, "clk": 9710, "ctr": 11.26, "cost": 2504850, "gaConv": 13, "gaRev": 87831000 }
+      { "dt": "08.05 (수) 19:00", "day": "수", "time": "19:00", "bucket": "저녁 (19~20시)", "type": "타깃", "format": "피드형", "tagClass": "tag-amber", "name": "미국 빅매치! 직관 투어 끝판왕🔥", "prod": "미주 스포츠 상품", "sends": 24187, "imp": 12118, "open": 50.10, "clk": 493, "ctr": 4.07, "cost": 483740, "gaConv": 1, "gaRev": 2798000 },
+      { "dt": "08.14 (금) 11:00", "day": "금", "time": "11:00", "bucket": "오전/점심 (11~12시)", "type": "전체", "format": "커머셜형", "tagClass": "tag-green", "name": "65주년 기념🎉 역대급 선물 도착!", "prod": "65주년 창립기념일 프로모션", "sends": 167358, "imp": 91496, "open": 54.67, "clk": 18877, "ctr": 20.63, "cost": 2510370, "gaConv": 23, "gaRev": 50592600 },
+      { "dt": "08.20 (목) 19:00", "day": "목", "time": "19:00", "bucket": "저녁 (19~20시)", "type": "타깃", "format": "커머셜형", "tagClass": "tag-amber", "name": "완벽한 편안함, 비즈니스로 떠나자👑", "prod": "유럽 비즈니스석 (비즈팩)", "sends": 76438, "imp": 50650, "open": 66.26, "clk": 18253, "ctr": 36.04, "cost": 1528760, "gaConv": 12, "gaRev": 126628000 },
+      { "dt": "08.26 (수) 17:00", "day": "수", "time": "17:00", "bucket": "퇴근전후 (17시)", "type": "전체", "format": "커머셜형", "tagClass": "tag-green", "name": "🔥홈쇼핑 HIT🔥 마지막 특가 기회", "prod": "홈쇼핑 방영 상품 취합", "sends": 166990, "imp": 86272, "open": 51.66, "clk": 9710, "ctr": 11.26, "cost": 2504850, "gaConv": 13, "gaRev": 87831000 }
     ],
-    "footnote": "* <strong>성과 해석 참고:</strong> 8월은 6~11월 중 최고 성과 월입니다. <code>08.20 비즈니스석</code>은 고단가(평균 1,055만 원)이면서도 <strong>전환 12건·CPA 12.7만 원</strong>을 기록하며 실질 매출과 효율을 동시에 달성했습니다.",
+    "footnote": "* <strong>성과 해석 참고:</strong> 8월은 6~11월 중 최고 성과 월입니다. <code>08.20 비즈니스석(커머셜형)</code>은 열람율(66.26%)·클릭률(36.04%)·전환(12건)·ROAS(8,283.1%) 전 지표 최상위를 기록했습니다.",
     "summary": [
-      "<strong>전체 성과 요약:</strong> 8월 총 4건(비용 7,027,720원) 기준, 평균 열람율 <strong>55.30%</strong>, 클릭률 <strong>19.68%</strong>, GA4 직접 예약 <strong>49건</strong>, 전환 매출 <strong>2억 6,785만 원(GA ROAS 3,811.3%)</strong>으로 6~11월 중 최고 실적을 기록했습니다.",
-      "<strong>핵심 고성과 캠페인:</strong> <code>08.20 비즈니스석(목 19:00, 타깃 20원)</code>이 열람율 <strong>66.26%</strong>, CTR <strong>36.04%</strong>, GA 매출 <strong>1.27억 원(ROAS 8,283.1%)</strong>을 기록했습니다.",
-      "<strong>모객 볼륨 견인:</strong> <code>08.14 65주년(23건, CPA 10.9만 원)</code>과 <code>08.26 홈쇼핑 HIT(13건, 매출 8,783만 원)</code>가 전환 모수를 크게 확보했습니다.",
-      "<strong>저효율 캠페인 확인:</strong> <code>08.05 미국 빅매치 직관</code>은 CTR 4.07%, 전환 1건(매출 280만 원)으로 좁은 타깃 모수의 한계가 나타났습니다."
+      "<strong>전체 성과 요약:</strong> 8월 총 4건(비용 7,027,720원) 기준, 평균 열람율 <strong>55.30%</strong>, 클릭수 <strong>47,333건(CTR 19.68%)</strong>, GA4 직접 예약 <strong>49건</strong>, 전환 매출 <strong>2억 6,785만 원(GA ROAS 3,811.3%)</strong>으로 최고 실적을 기록했습니다.",
+      "<strong>핵심 고성과 캠페인:</strong> <code>08.20 유럽 비즈니스석(커머셜형)</code>이 클릭수 18,253건(CTR <strong>36.04%</strong>), GA 매출 <strong>1.27억 원(ROAS 8,283.1%)</strong>을 기록했습니다.",
+      "<strong>모객 볼륨 견인:</strong> <code>08.14 65주년(커머셜형, 23건, CPA 10.9만 원)</code>과 <code>08.26 홈쇼핑 HIT(커머셜형, 13건, 매출 8,783만 원)</code>가 전환 모수를 확보했습니다.",
+      "<strong>저효율 캠페인 확인:</strong> <code>08.05 미주 스포츠 직관(피드형)</code>은 CTR 4.07%, 전환 1건(매출 280만 원)으로 좁은 타깃 모수의 한계가 나타났습니다."
     ]
   },
   "9": {
@@ -346,17 +353,17 @@ const monthlyData = {
     "subtitle": "분석 기간: 2026.09.01 ~ 2026.09.30 (총 4건 발송)",
     "label": "9월",
     "items": [
-      { "dt": "09.10 (목) 19:00", "day": "목", "time": "19:00", "bucket": "저녁 (19~20시)", "type": "전체 15원", "tagClass": "tag-green", "name": "🐥늦게 떠나는 새가 할인을 잡는다🦜", "sends": 166796, "imp": 86219, "open": 51.69, "clk": 13549, "ctr": 15.71, "cost": 2501940, "gaConv": 5, "gaRev": 18040000 },
-      { "dt": "09.15 (화) 16:30", "day": "화", "time": "16:30", "bucket": "오후 (14~16:30)", "type": "타깃 20원", "tagClass": "tag-amber", "name": "🚢꿈꿔온 크루즈, 지금 예약 타이밍", "sends": 76346, "imp": 49593, "open": 64.96, "clk": 10097, "ctr": 20.36, "cost": 1526920, "gaConv": 5, "gaRev": 20376400 },
-      { "dt": "09.19 (토) 11:30", "day": "토", "time": "11:30", "bucket": "오전/점심 (11~12시)", "type": "타깃 20원", "tagClass": "tag-amber", "name": "가족 여행 추천⚡ 괌 4,5일", "sends": 66060, "imp": 34183, "open": 51.75, "clk": 3727, "ctr": 10.90, "cost": 1321200, "gaConv": 2, "gaRev": 5370000 },
-      { "dt": "09.30 (수) 20:00", "day": "수", "time": "20:00", "bucket": "저녁 (19~20시)", "type": "타깃 20원", "tagClass": "tag-amber", "name": "낭만 가득, 유럽의 크리스마스로🎄", "sends": 64123, "imp": 43300, "open": 67.53, "clk": 7863, "ctr": 18.16, "cost": 1282460, "gaConv": 6, "gaRev": 70239600 }
+      { "dt": "09.10 (목) 19:00", "day": "목", "time": "19:00", "bucket": "저녁 (19~20시)", "type": "전체", "format": "카탈로그형", "tagClass": "tag-green", "name": "🐥늦게 떠나는 새가 할인을 잡는다🦜", "prod": "비수기 시즌 프로모션", "sends": 166796, "imp": 86219, "open": 51.69, "clk": 13549, "ctr": 15.71, "cost": 2501940, "gaConv": 5, "gaRev": 18040000 },
+      { "dt": "09.15 (화) 16:30", "day": "화", "time": "16:30", "bucket": "오후 (14~16:30)", "type": "타깃", "format": "피드형", "tagClass": "tag-amber", "name": "🚢꿈꿔온 크루즈, 지금 예약 타이밍", "prod": "크루즈 조기예약 / 지역별", "sends": 76346, "imp": 49593, "open": 64.96, "clk": 10097, "ctr": 20.36, "cost": 1526920, "gaConv": 5, "gaRev": 20376400 },
+      { "dt": "09.19 (토) 11:30", "day": "토", "time": "11:30", "bucket": "오전/점심 (11~12시)", "type": "타깃", "format": "피드형", "tagClass": "tag-amber", "name": "가족 여행 추천⚡괌 4,5일 (대양주)", "prod": "대양주 (괌/호주/뉴질랜드)", "sends": 66060, "imp": 34183, "open": 51.75, "clk": 3727, "ctr": 10.90, "cost": 1321200, "gaConv": 2, "gaRev": 5370000 },
+      { "dt": "09.30 (수) 20:00", "day": "수", "time": "20:00", "bucket": "저녁 (19~20시)", "type": "타깃", "format": "피드형", "tagClass": "tag-amber", "name": "낭만 가득, 유럽의 크리스마스로🎄", "prod": "유럽 크리스마스 마켓", "sends": 64123, "imp": 43300, "open": 67.53, "clk": 7863, "ctr": 18.16, "cost": 1282460, "gaConv": 6, "gaRev": 70239600 }
     ],
-    "footnote": "* <strong>성과 해석 참고:</strong> <code>09.30 유럽의 크리스마스</code>는 전환 6건·객단가 1,171만 원으로 9월 GA 매출의 <strong>61.6%(7,024만 원)</strong>를 견인했습니다.",
+    "footnote": "* <strong>성과 해석 참고:</strong> <code>09.30 유럽 크리스마스 마켓(피드형)</code>은 전환 6건·객단가 1,171만 원으로 9월 GA 매출의 <strong>61.6%(7,024만 원)</strong>를 견인했습니다.",
     "summary": [
-      "<strong>전체 성과 요약:</strong> 9월 총 4건(비용 6,632,520원) 기준, 평균 열람율 <strong>57.13%</strong>, 클릭률 <strong>16.52%</strong>, GA4 직접 예약 <strong>18건</strong>, 전환 매출 <strong>1억 1,403만 원(GA ROAS 1,719.2%)</strong>을 기록했습니다.",
-      "<strong>고단가 매출 및 반응 1위:</strong> <code>09.30 유럽의 크리스마스(수 20:00, 타깃 20원)</code>가 열람율 <strong>67.53%</strong>, 전환 6건, GA 매출 <strong>7,024만 원(ROAS 5,476.9%)</strong>을 기록했습니다.",
-      "<strong>크루즈 기획전 성과:</strong> <code>09.15 크루즈(화 16:30)</code>는 열람율 64.96%, CTR 20.36%, 전환 5건(ROAS 1,334.5%)으로 양호한 반응률을 보였습니다.",
-      "<strong>요일·시간대 특이사항:</strong> 저녁(<code>20:00</code>)과 오후(<code>16:30</code>) 타깃 발송이 열람율 65~67%대로 높았고, 오전(<code>토 11:30 괌</code>)은 51.75%, ROAS 406.4%로 부진했습니다."
+      "<strong>전체 성과 요약:</strong> 9월 총 4건(비용 6,632,520원) 기준, 평균 열람율 <strong>57.13%</strong>, 클릭수 <strong>35,236건(CTR 16.52%)</strong>, GA4 직접 예약 <strong>18건</strong>, 전환 매출 <strong>1억 1,403만 원(GA ROAS 1,719.2%)</strong>을 기록했습니다.",
+      "<strong>고단가 매출 및 반응 1위:</strong> <code>09.30 유럽 크리스마스 마켓(피드형)</code>이 열람율 <strong>67.53%</strong>, 전환 6건, GA 매출 <strong>7,024만 원(ROAS 5,476.9%)</strong>을 기록했습니다.",
+      "<strong>크루즈 기획전 성과:</strong> <code>09.15 크루즈 조기예약(피드형)</code>은 열람율 64.96%, 클릭수 10,097건(CTR 20.36%), 전환 5건(ROAS 1,334.5%)으로 양호한 반응률을 보였습니다.",
+      "<strong>카탈로그형 참고:</strong> <code>09.10 비수기 프로모션(카탈로그형)</code>은 클릭수 13,549건(CTR 15.71%) 대비 ROAS 721.0%로 낮았습니다."
     ]
   },
   "10": {
@@ -364,14 +371,14 @@ const monthlyData = {
     "subtitle": "분석 기간: 2026.10.01 ~ 2026.10.31 (총 2건 발송)",
     "label": "10월",
     "items": [
-      { "dt": "10.06 (화) 15:00", "day": "화", "time": "15:00", "bucket": "오후 (14~16:30)", "type": "타깃 20원", "tagClass": "tag-amber", "name": "경유 없이 한 번에! 이집트 전세기", "sends": 76548, "imp": 48768, "open": 63.71, "clk": 7771, "ctr": 15.93, "cost": 1530960, "gaConv": 3, "gaRev": 25560000 },
-      { "dt": "10.22 (목) 19:00", "day": "목", "time": "19:00", "bucket": "저녁 (19~20시)", "type": "전체 15원", "tagClass": "tag-green", "name": "남들보다 빠르게, 2027 특가 찜⚡", "sends": 166266, "imp": 93347, "open": 56.14, "clk": 17107, "ctr": 18.33, "cost": 2493990, "gaConv": 9, "gaRev": 40592200 }
+      { "dt": "10.06 (화) 15:00", "day": "화", "time": "15:00", "bucket": "오후 (14~16:30)", "type": "타깃", "format": "피드형", "tagClass": "tag-amber", "name": "경유 없이 한 번에! 이집트 전세기", "prod": "이집트 전세기 오픈", "sends": 76548, "imp": 48768, "open": 63.71, "clk": 7771, "ctr": 15.93, "cost": 1530960, "gaConv": 3, "gaRev": 25560000 },
+      { "dt": "10.22 (목) 19:00", "day": "목", "time": "19:00", "bucket": "저녁 (19~20시)", "type": "전체", "format": "피드형", "tagClass": "tag-green", "name": "남들보다 빠르게, 2027 특가 찜⚡", "prod": "조기예약 프로모션", "sends": 166266, "imp": 93347, "open": 56.14, "clk": 17107, "ctr": 18.33, "cost": 2493990, "gaConv": 9, "gaRev": 40592200 }
     ],
-    "footnote": "* <strong>성과 해석 참고:</strong> 10월은 2건만 발송되었습니다. <code>10.06 이집트 전세기</code>(3건, 객단가 852만 원)와 <code>10.22 2027 특가</code>(9건, 객단가 451만 원)가 각각 고단가·모객 볼륨을 분담했습니다.",
+    "footnote": "* <strong>성과 해석 참고:</strong> 10월은 2건 모두 피드형으로 발송되었습니다. <code>10.06 이집트 전세기</code>(3건, 객단가 852만 원)와 <code>10.22 조기예약</code>(9건, 객단가 451만 원)이 각각 고단가·모객 볼륨을 분담했습니다.",
     "summary": [
-      "<strong>전체 성과 요약:</strong> 10월 총 2건(비용 4,024,950원) 기준, 평균 열람율 <strong>58.53%</strong>, 클릭률 <strong>17.51%</strong>, GA4 직접 예약 <strong>12건</strong>, 전환 매출 <strong>6,615만 원(GA ROAS 1,643.6%)</strong>을 기록했습니다.",
-      "<strong>모객 효율 (볼륨형):</strong> <code>10.22 2027 특가(목 19:00, 전체 15원)</code>가 전환 <strong>9건(전체의 75.0%)</strong>, CPA <strong>27.7만 원</strong>, GA 매출 4,059만 원(ROAS 1,627.6%)을 기록했습니다.",
-      "<strong>테마 효율 (고단가형):</strong> <code>10.06 이집트 전세기(화 15:00, 타깃 20원)</code>는 열람율 <strong>63.71%</strong>, 전환 3건, GA 매출 2,556만 원(ROAS 1,669.5%)으로 높은 열람율을 보였습니다."
+      "<strong>전체 성과 요약:</strong> 10월 총 2건(비용 4,024,950원) 기준, 평균 열람율 <strong>58.53%</strong>, 클릭수 <strong>24,878건(CTR 17.51%)</strong>, GA4 직접 예약 <strong>12건</strong>, 전환 매출 <strong>6,615만 원(GA ROAS 1,643.6%)</strong>을 기록했습니다.",
+      "<strong>모객 효율 (볼륨형):</strong> <code>10.22 조기예약 프로모션(피드형)</code>이 클릭수 17,107건(CTR 18.33%), 전환 <strong>9건(전체의 75.0%)</strong>, CPA <strong>27.7만 원</strong>을 기록했습니다.",
+      "<strong>테마 효율 (고단가형):</strong> <code>10.06 이집트 전세기(피드형)</code>는 열람율 <strong>63.71%</strong>, 전환 3건, GA 매출 2,556만 원(ROAS 1,669.5%)을 기록했습니다."
     ]
   },
   "11": {
@@ -379,92 +386,98 @@ const monthlyData = {
     "subtitle": "분석 기간: 2026.11.01 ~ 2026.11.30 (총 4건 발송)",
     "label": "11월",
     "items": [
-      { "dt": "11.07 (토) 14:00", "day": "토", "time": "14:00", "bucket": "오후 (14~16:30)", "type": "타깃 20원", "tagClass": "tag-amber", "name": "🌍살면서 한 번은, 버킷리스트 여행", "sends": 104984, "imp": 69137, "open": 65.85, "clk": 18726, "ctr": 27.09, "cost": 2099680, "gaConv": 2, "gaRev": 44190000 },
-      { "dt": "11.10 (화) 19:00", "day": "화", "time": "19:00", "bucket": "저녁 (19~20시)", "type": "타깃 20원", "tagClass": "tag-amber", "name": "놓치면 손해! 괌 여행 선착순 할인⚡", "sends": 97822, "imp": 52513, "open": 53.68, "clk": 3663, "ctr": 6.98, "cost": 1956440, "gaConv": 1, "gaRev": 1483200 },
-      { "dt": "11.23 (월) 20:00", "day": "월", "time": "20:00", "bucket": "저녁 (19~20시)", "type": "전체 15원", "tagClass": "tag-green", "name": "1년에 단 한번! 드디어 돌아온 블프", "sends": 165830, "imp": 92037, "open": 55.50, "clk": 15706, "ctr": 17.06, "cost": 2487450, "gaConv": 10, "gaRev": 47015000 },
-      { "dt": "11.30 (월) 20:00", "day": "월", "time": "20:00", "bucket": "저녁 (19~20시)", "type": "타깃 20원", "tagClass": "tag-amber", "name": "한겨울에 만나는 눈부신 여름 ☀️", "sends": 74660, "imp": 47081, "open": 63.06, "clk": 4203, "ctr": 8.93, "cost": 1493200, "gaConv": 3, "gaRev": 15560400 }
+      { "dt": "11.07 (토) 14:00", "day": "토", "time": "14:00", "bucket": "오후 (14~16:30)", "type": "타깃", "format": "피드형", "tagClass": "tag-amber", "name": "🌍살면서 한 번은, 버킷리스트 여행", "prod": "인도/아이슬란드/이집트/아프리카/요르단/중남미", "sends": 104984, "imp": 69137, "open": 65.85, "clk": 18726, "ctr": 27.09, "cost": 2099680, "gaConv": 2, "gaRev": 44190000 },
+      { "dt": "11.10 (화) 19:00", "day": "화", "time": "19:00", "bucket": "저녁 (19~20시)", "type": "타깃", "format": "커머셜형", "tagClass": "tag-amber", "name": "놓치면 손해! 괌 여행 선착순 할인⚡", "prod": "괌 프로모션", "sends": 97822, "imp": 52513, "open": 53.68, "clk": 3663, "ctr": 6.98, "cost": 1956440, "gaConv": 1, "gaRev": 1483200 },
+      { "dt": "11.23 (월) 20:00", "day": "월", "time": "20:00", "bucket": "저녁 (19~20시)", "type": "전체", "format": "커머셜형", "tagClass": "tag-green", "name": "1년에 단 한번! 드디어 돌아온 블프", "prod": "블랙프라이데이 프로모션", "sends": 165830, "imp": 92037, "open": 55.50, "clk": 15706, "ctr": 17.06, "cost": 2487450, "gaConv": 10, "gaRev": 47015000 },
+      { "dt": "11.30 (월) 20:00", "day": "월", "time": "20:00", "bucket": "저녁 (19~20시)", "type": "타깃", "format": "피드형", "tagClass": "tag-amber", "name": "한겨울에 만나는 눈부신 여름 ☀️", "prod": "호주 · 뉴질랜드", "sends": 74660, "imp": 47081, "open": 63.06, "clk": 4203, "ctr": 8.93, "cost": 1493200, "gaConv": 3, "gaRev": 15560400 }
     ],
-    "footnote": "* <strong>성과 해석 참고:</strong> <code>11.07 버킷리스트 여행</code>은 객단가(2,210만 원)가 높은 상품 특성상 <strong>2건의 전환으로 최고 GA ROAS(2,104.6%)</strong>를 기록했습니다. 반면 <code>11.23 블프</code>는 <strong>전환 10건(전체의 62.5%) · CPA 24.9만 원</strong>으로 실질적인 모객 볼륨과 획득 효율을 견인했습니다.",
+    "footnote": "* <strong>성과 해석 참고:</strong> <code>11.07 버킷리스트(피드형)</code>은 클릭수 18,726건(CTR 27.09%)과 고단가 2건으로 최고 ROAS(2,104.6%)를 기록했고, <code>11.23 블프(커머셜형)</code>는 전환 10건(전체의 62.5%)·CPA 24.9만 원으로 실질 모객 효율을 견인했습니다.",
     "summary": [
-      "<strong>전체 성과 요약:</strong> 11월 카카오 캐러셀 총 4건 발송(비용 8,036,770원) 기준, 평균 열람율 <strong>58.82%</strong>, 클릭률 <strong>16.22%</strong>, GA4 직접 예약 <strong>16건</strong>, 전환 매출 <strong>1억 825만 원(GA ROAS 1,346.9%)</strong>을 기록했습니다.",
-      "<strong>전환 볼륨 및 획득 효율 (모객형):</strong> 전체 전환 16건 중 <strong>10건(62.5%)</strong>이 <code>11.23 블프(전체 15원)</code> 단일 발송에서 발생했으며, 전환 매출(4,702만 원)과 CPA(24.9만 원) 모두 11월 최고 수준의 안정적인 효율을 보였습니다.",
-      "<strong>고단가 매출 기여 (매출형):</strong> <code>11.07 버킷리스트 여행</code>은 최고 열람율(65.85%)과 CTR(27.09%)을 기록하며 고가 상품 2건(평균 객단가 2,210만 원)으로 <strong>최고 GA ROAS(2,104.6%)</strong>를 달성했습니다.",
-      "<strong>저효율 캠페인 확인:</strong> <code>11.10 괌 선착순 할인</code>은 열람율(53.68%)·CTR(6.98%)·전환(1건)·ROAS(75.8%) 전 지표에서 11월 최하위 성과를 기록했습니다.",
-      "<strong>요일·시간대 특이사항:</strong> 11월 표본(4건) 기준 <code>토요일 14:00(버킷리스트)</code>가 열람율 65.85%로 가장 높았고 <code>화요일 19:00(괌)</code>가 53.68%로 가장 낮았으나, 표본 수가 적어 개별 소재 영향이 함께 반영된 결과입니다."
+      "<strong>전체 성과 요약:</strong> 11월 총 4건 발송(비용 8,036,770원) 기준, 평균 열람율 <strong>58.82%</strong>, 클릭수 <strong>42,298건(CTR 16.22%)</strong>, GA4 직접 예약 <strong>16건</strong>, 전환 매출 <strong>1억 825만 원(GA ROAS 1,346.9%)</strong>을 기록했습니다.",
+      "<strong>전환 볼륨 및 획득 효율 (모객형):</strong> <code>11.23 블랙프라이데이(커머셜형)</code>에서 전환 10건(62.5%), 매출 4,702만 원(CPA 24.9만 원)을 기록했습니다.",
+      "<strong>고단가 매출 및 클릭 기여:</strong> <code>11.07 버킷리스트 여행(피드형)</code>은 클릭수 <strong>18,726건(CTR 27.09%)</strong>과 평균 객단가 2,210만 원(2건)으로 <strong>최고 GA ROAS(2,104.6%)</strong>를 달성했습니다.",
+      "<strong>저효율 캠페인 확인:</strong> <code>11.10 괌 프로모션(커머셜형)</code>은 열람율(53.68%)·CTR(6.98%)·전환(1건)·ROAS(75.8%) 전 지표에서 최하위 성과를 기록했습니다."
     ]
   }
 };
 
-// Build 'all' dataset
 const allItems = ["6","8","9","10","11"].flatMap(m => monthlyData[m].items);
 monthlyData["all"] = {
   "title": "2026년 6~11월 카카오 캐러셀 성과 대시보드",
   "subtitle": "분석 기간: 2026.06.01 ~ 2026.11.30 (총 17건 발송 · 누적)",
   "label": "6~11월 누적",
   "items": allItems,
-  "footnote": "* <strong>성과 해석 참고:</strong> 6~11월 누적 17건 데이터입니다. <code>08.20 비즈니스석</code>은 고단가이면서도 전환 12건을 기록해 <strong>열람율(2위)·전환수(3위)·GA ROAS(1위)</strong> 세 부문에 모두 포함되었습니다.",
-  "summary": [
-    "<strong>전체 누적 요약:</strong> 6~11월 총 17건(비용 33,290,000원) 기준, 평균 열람율 <strong>56.18%</strong>, 클릭률 <strong>16.92%</strong>, GA4 직접 예약 <strong>116건</strong>, 전환 매출 <strong>6억 4,063만 원(GA ROAS 1,924.4%)</strong>을 기록했습니다.",
-    "<strong>전체(15원) vs 타깃(20원) 효율 격차:</strong> 건당 20원 타깃 발송(9건)은 평균 열람율 <strong>61.61%</strong>, GA ROAS <strong>2,361.0%</strong>로, 전체 발송(8건, 열람율 53.49%, GA ROAS 1,636.7%) 대비 모두 높은 효율을 보였습니다.",
-    "<strong>대표 고성과 포맷:</strong> <code>08.20 비즈니스석</code>(전환 12건, ROAS 8,283.1%), <code>08.26 홈쇼핑 HIT</code>(전환 13건, ROAS 3,506.4%), <code>08.14 65주년</code>(전환 23건, CPA 10.9만 원)이 하반기 핵심 성과를 견인했습니다.",
-    "<strong>요일·시간대 누적 추이:</strong> 복수 표본 기준 <code>오후(14~16:30, 3건)</code>가 평균 열람율 <strong>64.95%</strong>로 가장 높았고, <code>저녁(19~20시, 8건)</code>이 GA 전환 <strong>47건 · 매출 3.22억 원(전체의 50.3%)</strong>으로 가장 큰 매출 모수를 기록했습니다."
-  ]
+  "footnote": "",
+  "summary": []
 };
 
 let weekdayChartInstance = null;
 let timeChartInstance = null;
 let trendChartInstance = null;
-let typeChartInstance = null;
+let formatChartInstance = null;
 
 function fmt(n) { return Math.round(n).toLocaleString('ko-KR'); }
 
+function renderFormatBadge(f) {
+  if (f === '커머셜형') return '<span class="tag tag-blue">커머셜형</span>';
+  if (f === '피드형') return '<span class="tag tag-purple">피드형</span>';
+  return '<span class="tag tag-gray">' + f + '</span>';
+}
+
 function renderAllExtras() {
-  // TOP 3 Cards
-  const byOpen = [...allItems].sort((a,b) => b.open - a.open).slice(0,3);
-  const byConv = [...allItems].sort((a,b) => b.gaConv - a.gaConv).slice(0,3);
-  const byRoas = [...allItems].sort((a,b) => (b.gaRev/b.cost) - (a.gaRev/a.cost)).slice(0,3);
+  const byOpen = [...allItems].sort((a,b) => b.open - a.open).slice(0,5);
+  const byClk = [...allItems].sort((a,b) => b.clk - a.clk).slice(0,5);
+  const byConv = [...allItems].sort((a,b) => b.gaConv - a.gaConv).slice(0,5);
+  const byRoas = [...allItems].sort((a,b) => (b.gaRev/b.cost) - (a.gaRev/a.cost)).slice(0,5);
 
   const renderList = (arr, type) => arr.map((item, idx) => {
     let valHtml = '', metaHtml = '';
     if (type === 'open') {
       valHtml = `${item.open.toFixed(2)}%`;
-      metaHtml = `${item.dt.split(' ')[0]} · ${fmt(item.imp)}회 열람 · ${item.type}`;
+      metaHtml = `${item.dt.split(' ')[0]} · ${item.format} · ${fmt(item.imp)}회 열람 · ${item.type}`;
+    } else if (type === 'clk') {
+      valHtml = `${fmt(item.clk)}건`;
+      metaHtml = `${item.dt.split(' ')[0]} · ${item.format} · CTR ${item.ctr.toFixed(2)}% · ${item.type}`;
     } else if (type === 'conv') {
       const cpa = item.cost / item.gaConv;
       valHtml = `${item.gaConv}건`;
-      metaHtml = `${item.dt.split(' ')[0]} · CPA ${fmt(cpa)}원 · ${item.type}`;
+      metaHtml = `${item.dt.split(' ')[0]} · ${item.format} · CPA ${fmt(cpa)}원 · ${item.type}`;
     } else {
       const roas = item.gaRev / item.cost * 100;
       const ticket = item.gaRev / item.gaConv;
       valHtml = `${Math.round(roas).toLocaleString('ko-KR')}%`;
-      metaHtml = `${item.dt.split(' ')[0]} · ${item.gaConv}건 · 객단가 ${fmt(ticket/10000)}만 원`;
+      metaHtml = `${item.dt.split(' ')[0]} · ${item.format} · ${item.gaConv}건 · 객단가 ${fmt(ticket/10000)}만 원`;
     }
     return `
-      <div class="top3-item">
+      <div class="top5-item">
         <div class="rank-badge rank-${idx+1}">${idx+1}</div>
-        <div class="top3-info">
-          <div class="top3-name" title="${item.name}">${item.name}</div>
-          <div class="top3-meta">${metaHtml}</div>
+        <div class="top5-info">
+          <div class="top5-name" title="${item.name}">${item.name}</div>
+          <div class="top5-meta">${metaHtml}</div>
         </div>
-        <div class="top3-val">${valHtml}</div>
+        <div class="top5-val">${valHtml}</div>
       </div>
     `;
   }).join('');
 
-  document.getElementById('top3-grid').innerHTML = `
-    <div class="top3-card"><h3>열람율 TOP 3 <span>Top 3 by Open Rate</span></h3>${renderList(byOpen, 'open')}</div>
-    <div class="top3-card"><h3>GA 전환수 TOP 3 <span>Top 3 by GA Conversions</span></h3>${renderList(byConv, 'conv')}</div>
-    <div class="top3-card"><h3>GA ROAS TOP 3 <span>Top 3 by GA ROAS</span></h3>${renderList(byRoas, 'roas')}</div>
+  document.getElementById('top5-grid').innerHTML = `
+    <div class="top5-card"><h3>열람율 TOP 5 <span>Top 5 by Open Rate</span></h3>${renderList(byOpen, 'open')}</div>
+    <div class="top5-card"><h3>클릭수 TOP 5 <span>Top 5 by Clicks (CTR)</span></h3>${renderList(byClk, 'clk')}</div>
+    <div class="top5-card"><h3>GA 전환수 TOP 5 <span>Top 5 by GA Conversions</span></h3>${renderList(byConv, 'conv')}</div>
+    <div class="top5-card"><h3>GA ROAS TOP 5 <span>Top 5 by GA ROAS</span></h3>${renderList(byRoas, 'roas')}</div>
   `;
 
-  // Trend Chart
   const mKeys = ["6","8","9","10","11"];
   const mLabels = ["6월","8월","9월","10월","11월"];
-  const mConvs = mKeys.map(k => monthlyData[k].items.reduce((a,b)=>a+b.gaConv,0));
   const mOpens = mKeys.map(k => {
     const s = monthlyData[k].items.reduce((a,b)=>a+b.sends,0);
     const i = monthlyData[k].items.reduce((a,b)=>a+b.imp,0);
     return Number((i/s*100).toFixed(2));
+  });
+  const mCtrs = mKeys.map(k => {
+    const i = monthlyData[k].items.reduce((a,b)=>a+b.imp,0);
+    const c = monthlyData[k].items.reduce((a,b)=>a+b.clk,0);
+    return Number((c/i*100).toFixed(2));
   });
 
   if (trendChartInstance) trendChartInstance.destroy();
@@ -472,38 +485,41 @@ function renderAllExtras() {
     data: {
       labels: mLabels,
       datasets: [
-        { type: 'bar', label: 'GA 전환수(건)', data: mConvs, backgroundColor: '#0073cf', borderRadius: 6, yAxisID: 'y' },
-        { type: 'line', label: '평균 열람율(%)', data: mOpens, borderColor: '#002554', backgroundColor: '#002554', tension: 0.3, borderWidth: 2.5, pointRadius: 4, yAxisID: 'y1' }
+        { type: 'bar', label: '평균 열람율(%)', data: mOpens, backgroundColor: '#0073cf', borderRadius: 6, yAxisID: 'y' },
+        { type: 'line', label: '평균 클릭률 CTR(%)', data: mCtrs, borderColor: '#002554', backgroundColor: '#002554', tension: 0.3, borderWidth: 2.5, pointRadius: 4, yAxisID: 'y1' }
       ]
     },
     options: {
       responsive: true,
       scales: {
-        y: { beginAtZero: true, position: 'left', title: { display: true, text: '전환수(건)' } },
-        y1: { min: 45, max: 65, position: 'right', grid: { drawOnChartArea: false }, title: { display: true, text: '열람율(%)' } }
+        y: { min: 40, max: 70, position: 'left', title: { display: true, text: '열람율(%)' } },
+        y1: { min: 10, max: 25, position: 'right', grid: { drawOnChartArea: false }, title: { display: true, text: 'CTR(%)' } }
       }
     }
   });
 
-  // Type Comparison Chart
-  const grp = { '전체 15원': { sends:0, imp:0, clk:0, cost:0, rev:0 }, '타깃 20원': { sends:0, imp:0, clk:0, cost:0, rev:0 } };
-  allItems.forEach(x => {
-    grp[x.type].sends += x.sends; grp[x.type].imp += x.imp; grp[x.type].clk += x.clk; grp[x.type].cost += x.cost; grp[x.type].rev += x.gaRev;
+  const fmts = ['커머셜형', '피드형', '카탈로그형'];
+  const fData = fmts.map(f => {
+    const arr = allItems.filter(x => x.format === f);
+    const s = arr.reduce((a,b)=>a+b.sends,0);
+    const i = arr.reduce((a,b)=>a+b.imp,0);
+    const c = arr.reduce((a,b)=>a+b.clk,0);
+    return { open: s>0 ? Number((i/s*100).toFixed(2)) : 0, ctr: i>0 ? Number((c/i*100).toFixed(2)) : 0 };
   });
-  if (typeChartInstance) typeChartInstance.destroy();
-  typeChartInstance = new Chart(document.getElementById('typeChart').getContext('2d'), {
+
+  if (formatChartInstance) formatChartInstance.destroy();
+  formatChartInstance = new Chart(document.getElementById('formatChart').getContext('2d'), {
     type: 'bar',
     data: {
-      labels: ['평균 열람율(%)', '노출 대비 CTR(%)'],
+      labels: ['커머셜형 (6건)', '피드형 (10건)', '카탈로그형 (1건)'],
       datasets: [
-        { label: '전체 15원 (8건)', data: [Number((grp['전체 15원'].imp/grp['전체 15원'].sends*100).toFixed(2)), Number((grp['전체 15원'].clk/grp['전체 15원'].imp*100).toFixed(2))], backgroundColor: '#94a3b8', borderRadius: 6 },
-        { label: '타깃 20원 (9건)', data: [Number((grp['타깃 20원'].imp/grp['타깃 20원'].sends*100).toFixed(2)), Number((grp['타깃 20원'].clk/grp['타깃 20원'].imp*100).toFixed(2))], backgroundColor: '#002554', borderRadius: 6 }
+        { label: '평균 열람율(%)', data: fData.map(x=>x.open), backgroundColor: '#002554', borderRadius: 6 },
+        { label: '노출 대비 CTR(%)', data: fData.map(x=>x.ctr), backgroundColor: '#00a8e8', borderRadius: 6 }
       ]
     },
     options: { responsive: true, scales: { y: { beginAtZero: true, max: 70 } } }
   });
 
-  // Heatmap Table
   const days = ['월','화','수','목','금','토'];
   const buckets = ['오전/점심 (11~12시)','오후 (14~16:30)','퇴근전후 (17시)','저녁 (19~20시)'];
   let hmHtml = `<thead><tr><th>요일 \ 시간대</th>${buckets.map(b => `<th>${b}</th>`).join('')}</tr></thead><tbody>`;
@@ -535,7 +551,7 @@ function renderMonth(m) {
   if (!data) return;
 
   const isAll = (m === 'all');
-  document.getElementById('top3-section').classList.toggle('hidden', !isAll);
+  document.getElementById('top5-section').classList.toggle('hidden', !isAll);
   document.getElementById('all-charts-section').classList.toggle('hidden', !isAll);
   document.getElementById('heatmap-section').classList.toggle('hidden', !isAll);
   document.getElementById('detail-section').classList.toggle('hidden', isAll);
@@ -549,11 +565,11 @@ function renderMonth(m) {
   document.getElementById('page-title').textContent = data.title;
   document.getElementById('page-subtitle').textContent = data.subtitle;
   document.getElementById('sec1-title').textContent = `1. ${data.label} 핵심 성과 요약 (GA4 기준)`;
-  document.getElementById('sec2-title').textContent = isAll ? `3. 6~11월 전체 캐러셀 발송 상세 데이터 (17건)` : `2. ${data.label} 캐러셀 발송 건별 상세 데이터`;
-  document.getElementById('sec3-title').textContent = isAll ? `3. 요일별 / 시간대별 열람율 분석 (6~11월 누적)` : `3. 요일별 / 시간대별 열람율 분석 (${data.label} 실적)`;
-  document.getElementById('weekday-chart-title').textContent = `요일별 열람율(%) 비교 (${data.label})`;
-  document.getElementById('time-chart-title').textContent = `발송 시간대별 열람율(%) 비교 (${data.label})`;
-  document.getElementById('sec4-title').textContent = isAll ? `4. 6~11월 최종 총평` : `4. ${data.label} 최종 총평`;
+  document.getElementById('sec2-title').textContent = `2. ${data.label} 캐러셀 발송 건별 상세 데이터`;
+  document.getElementById('sec3-title').textContent = isAll ? `3. 요일별 / 시간대별 열람율 · 클릭률(CTR) 분석 (6~11월 누적)` : `3. 요일별 / 시간대별 열람율 · 클릭률(CTR) 분석 (${data.label} 실적)`;
+  document.getElementById('weekday-chart-title').textContent = `요일별 열람율(%) · 클릭률(CTR, %) 비교 (${data.label})`;
+  document.getElementById('time-chart-title').textContent = `발송 시간대별 열람율(%) · 클릭률(CTR, %) 비교 (${data.label})`;
+  document.getElementById('sec4-title').textContent = `4. ${data.label} 최종 총평`;
 
   const totSends = data.items.reduce((a, b) => a + b.sends, 0);
   const totImp = data.items.reduce((a, b) => a + b.imp, 0);
@@ -570,25 +586,22 @@ function renderMonth(m) {
 
   const fullCnt = data.items.filter(x => x.type.includes('전체')).length;
   const tgtCnt = data.items.filter(x => x.type.includes('타깃')).length;
-  const openVals = data.items.map(x => x.open);
-  const maxOpen = Math.max(...openVals).toFixed(2);
-  const minOpen = Math.min(...openVals).toFixed(2);
 
   document.getElementById('kpi-grid').innerHTML = `
     <div class="kpi-card">
       <div class="kpi-label">총 발송 수</div>
       <div class="kpi-value">${fmt(totSends)}명</div>
-      <div class="kpi-sub">전체 ${fullCnt}건(15원) · 타깃 ${tgtCnt}건(20원)</div>
+      <div class="kpi-sub">전체 ${fullCnt}건 · 타깃 ${tgtCnt}건</div>
     </div>
     <div class="kpi-card">
-      <div class="kpi-label">총 열람수 (노출수)</div>
+      <div class="kpi-label">총 열람수 (열람율)</div>
       <div class="kpi-value">${fmt(totImp)}회</div>
-      <div class="kpi-sub">총 클릭수 ${fmt(totClk)}건 (CTR ${avgCtr.toFixed(2)}%)</div>
+      <div class="kpi-sub">평균 열람율 <strong>${avgOpen.toFixed(2)}%</strong></div>
     </div>
     <div class="kpi-card">
-      <div class="kpi-label">평균 열람율</div>
-      <div class="kpi-value">${avgOpen.toFixed(2)}%</div>
-      <div class="kpi-sub">최고 ${maxOpen}% / 최저 ${minOpen}%</div>
+      <div class="kpi-label">총 클릭수 (CTR)</div>
+      <div class="kpi-value">${fmt(totClk)}건</div>
+      <div class="kpi-sub">노출 대비 CTR <strong>${avgCtr.toFixed(2)}%</strong></div>
     </div>
     <div class="kpi-card">
       <div class="kpi-label">총 발송비용 (VAT-)</div>
@@ -608,24 +621,22 @@ function renderMonth(m) {
   `;
 
   let rowsHtml = data.items.map(item => {
-    const cpa = item.gaConv > 0 ? item.cost / item.gaConv : 0;
     const ticket = item.gaConv > 0 ? item.gaRev / item.gaConv : 0;
     const roas = item.cost > 0 ? item.gaRev / item.cost * 100 : 0;
     const roasTag = roas >= 2000 ? 'tag-blue' : (roas >= 1000 ? 'tag-green' : 'tag-red');
     return `
       <tr>
         <td>${item.dt}</td>
-        <td><span class="tag ${item.tagClass}">${item.type}</span></td>
+        <td><span class="tag ${item.tagClass}">${item.type}</span> ${renderFormatBadge(item.format)}</td>
         <td>${item.name}</td>
+        <td style="font-size:12px;color:#475569;">${item.prod}</td>
         <td>${fmt(item.sends)}</td>
-        <td>${fmt(item.imp)}</td>
-        <td><strong>${item.open.toFixed(2)}%</strong></td>
-        <td>${fmt(item.clk)} (${item.ctr.toFixed(2)}%)</td>
+        <td>${fmt(item.imp)} (<strong>${item.open.toFixed(2)}%</strong>)</td>
+        <td>${fmt(item.clk)} (<strong>${item.ctr.toFixed(2)}%</strong>)</td>
         <td>${fmt(item.cost)}원</td>
         <td>${fmt(item.gaConv)}건</td>
-        <td>${fmt(cpa)}원</td>
-        <td>${fmt(ticket)}원</td>
         <td>${fmt(item.gaRev)}원</td>
+        <td>${fmt(ticket)}원</td>
         <td><span class="tag ${roasTag}">${roas.toLocaleString('ko-KR', {minimumFractionDigits:1, maximumFractionDigits:1})}%</span></td>
       </tr>
     `;
@@ -633,60 +644,58 @@ function renderMonth(m) {
 
   rowsHtml += `
     <tr class="total-row">
-      <td colspan="3">${data.label} 합계 / 가중평균</td>
+      <td colspan="4">${data.label} 합계 / 가중평균</td>
       <td>${fmt(totSends)}</td>
-      <td>${fmt(totImp)}</td>
-      <td>${avgOpen.toFixed(2)}%</td>
+      <td>${fmt(totImp)} (${avgOpen.toFixed(2)}%)</td>
       <td>${fmt(totClk)} (${avgCtr.toFixed(2)}%)</td>
       <td>${fmt(totCost)}원</td>
       <td>${fmt(totGaConv)}건</td>
-      <td>${fmt(avgCpa)}원</td>
-      <td>${fmt(avgTicket)}원</td>
       <td>${fmt(totGaRev)}원</td>
+      <td>${fmt(avgTicket)}원</td>
       <td>${avgRoas.toLocaleString('ko-KR', {minimumFractionDigits:1, maximumFractionDigits:1})}%</td>
     </tr>
   `;
   document.getElementById('detail-tbody').innerHTML = rowsHtml;
   document.getElementById('detail-footnote').innerHTML = data.footnote;
 
-  // Group by Weekday
   const dayMap = {};
   data.items.forEach(item => {
-    if (!dayMap[item.day]) dayMap[item.day] = { cnt: 0, sends: 0, imp: 0 };
-    dayMap[item.day].cnt += 1; dayMap[item.day].sends += item.sends; dayMap[item.day].imp += item.imp;
+    if (!dayMap[item.day]) dayMap[item.day] = { cnt: 0, sends: 0, imp: 0, clk: 0 };
+    dayMap[item.day].cnt += 1; dayMap[item.day].sends += item.sends; dayMap[item.day].imp += item.imp; dayMap[item.day].clk += item.clk;
   });
   const dayArr = Object.entries(dayMap).map(([day, v]) => ({
-    label: day + '요일', cnt: v.cnt, sends: v.sends, imp: v.imp, open: v.imp / v.sends * 100
+    label: day + '요일', cnt: v.cnt, sends: v.sends, imp: v.imp, clk: v.clk, open: v.imp / v.sends * 100, ctr: v.clk / v.imp * 100
   })).sort((a, b) => b.open - a.open);
 
   document.getElementById('weekday-tbody').innerHTML = dayArr.map(d => `
-    <tr><td>${d.label}</td><td>${d.cnt}건</td><td>${fmt(d.sends)}</td><td>${fmt(d.imp)}</td><td><strong>${d.open.toFixed(2)}%</strong></td></tr>
+    <tr><td>${d.label}</td><td>${d.cnt}건</td><td>${fmt(d.sends)}</td><td>${fmt(d.imp)} (<strong>${d.open.toFixed(2)}%</strong>)</td><td>${fmt(d.clk)} (<strong>${d.ctr.toFixed(2)}%</strong>)</td></tr>
   `).join('');
 
-  // Group by Time (bucket in 'all', exact time in monthly)
   const timeMap = {};
   data.items.forEach(item => {
     const key = isAll ? item.bucket : item.time;
-    if (!timeMap[key]) timeMap[key] = { cnt: 0, sends: 0, imp: 0 };
-    timeMap[key].cnt += 1; timeMap[key].sends += item.sends; timeMap[key].imp += item.imp;
+    if (!timeMap[key]) timeMap[key] = { cnt: 0, sends: 0, imp: 0, clk: 0 };
+    timeMap[key].cnt += 1; timeMap[key].sends += item.sends; timeMap[key].imp += item.imp; timeMap[key].clk += item.clk;
   });
   const timeArr = Object.entries(timeMap).map(([t, v]) => ({
-    label: t, cnt: v.cnt, sends: v.sends, imp: v.imp, open: v.imp / v.sends * 100
+    label: t, cnt: v.cnt, sends: v.sends, imp: v.imp, clk: v.clk, open: v.imp / v.sends * 100, ctr: v.clk / v.imp * 100
   })).sort((a, b) => b.open - a.open);
 
   document.getElementById('time-tbody').innerHTML = timeArr.map(t => `
-    <tr><td>${t.label}</td><td>${t.cnt}건</td><td>${fmt(t.sends)}</td><td>${fmt(t.imp)}</td><td><strong>${t.open.toFixed(2)}%</strong></td></tr>
+    <tr><td>${t.label}</td><td>${t.cnt}건</td><td>${fmt(t.sends)}</td><td>${fmt(t.imp)} (<strong>${t.open.toFixed(2)}%</strong>)</td><td>${fmt(t.clk)} (<strong>${t.ctr.toFixed(2)}%</strong>)</td></tr>
   `).join('');
 
-  const colors = ['#002554', '#0073cf', '#00a8e8', '#38bdf8', '#64748b', '#94a3b8'];
   if (weekdayChartInstance) weekdayChartInstance.destroy();
   weekdayChartInstance = new Chart(document.getElementById('weekdayChart').getContext('2d'), {
     type: 'bar',
     data: {
       labels: dayArr.map(d => `${d.label} (${d.cnt}건)`),
-      datasets: [{ label: '열람율 (%)', data: dayArr.map(d => Number(d.open.toFixed(2))), backgroundColor: colors.slice(0, dayArr.length), borderRadius: 6 }]
+      datasets: [
+        { label: '열람율 (%)', data: dayArr.map(d => Number(d.open.toFixed(2))), backgroundColor: '#002554', borderRadius: 5 },
+        { label: 'CTR (%)', data: dayArr.map(d => Number(d.ctr.toFixed(2))), backgroundColor: '#00a8e8', borderRadius: 5 }
+      ]
     },
-    options: { responsive: true, plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true, max: 80, title: { display: true, text: '열람율 (%)' } } } }
+    options: { responsive: true, scales: { y: { beginAtZero: true, max: 75 } } }
   });
 
   if (timeChartInstance) timeChartInstance.destroy();
@@ -694,9 +703,12 @@ function renderMonth(m) {
     type: 'bar',
     data: {
       labels: timeArr.map(t => `${t.label} (${t.cnt}건)`),
-      datasets: [{ label: '열람율 (%)', data: timeArr.map(t => Number(t.open.toFixed(2))), backgroundColor: ['#00a8e8', '#0073cf', '#002554', '#64748b'].slice(0, timeArr.length), borderRadius: 6 }]
+      datasets: [
+        { label: '열람율 (%)', data: timeArr.map(t => Number(t.open.toFixed(2))), backgroundColor: '#002554', borderRadius: 5 },
+        { label: 'CTR (%)', data: timeArr.map(t => Number(t.ctr.toFixed(2))), backgroundColor: '#00a8e8', borderRadius: 5 }
+      ]
     },
-    options: { responsive: true, plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true, max: 80, title: { display: true, text: '열람율 (%)' } } } }
+    options: { responsive: true, scales: { y: { beginAtZero: true, max: 75 } } }
   });
 
   document.getElementById('summary-list').innerHTML = data.summary.map(s => `<li>${s}</li>`).join('');
