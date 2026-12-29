@@ -114,7 +114,7 @@
       <div>
         <div class="badge">HANJIN TRAVEL · KAKAO CAROUSEL REPORT</div>
         <h1 id="page-title">2026년 6~11월 카카오 캐러셀 성과 대시보드</h1>
-        <p id="page-subtitle">분석 기간: 2026.06.01 ~ 2026.11.30 (총 17건 발송 · 누적)</p>
+        <p id="page-subtitle">분석 기간: 2026.06.01 ~ 2026.11.30 (총 19건 발송 · 누적)</p>
       </div>
       <div class="selector-wrap">
         <div class="month-selector" id="month-selector">
@@ -123,9 +123,9 @@
           <button class="month-btn" data-month="10">10월</button>
           <button class="month-btn" data-month="9">9월</button>
           <button class="month-btn" data-month="8">8월</button>
+          <button class="month-btn" data-month="7">7월</button>
           <button class="month-btn" data-month="6">6월</button>
         </div>
-        <div class="july-note">7월 미집행 (추후 반영 예정)</div>
       </div>
     </div>
     <div class="meta-info">
@@ -142,7 +142,7 @@
 
   <!-- Section: TOP 5 (Visible in 'all' view) -->
   <div id="top5-section">
-    <div class="section-title">2. 누적 TOP 5 캠페인 (6~11월, 총 17건)</div>
+    <div class="section-title">2. 누적 TOP 5 캠페인 (6~11월, 총 19건)</div>
     <div class="top5-grid" id="top5-grid"></div>
   </div>
 
@@ -155,7 +155,7 @@
     <div class="card">
       <h3>포맷별 성과 비교 (커머셜형 vs 피드형 vs 카탈로그형)</h3>
       <canvas id="formatChart" height="200"></canvas>
-      <p class="footnote">* <strong>커머셜형(6건):</strong> 열람율 54.3% · CTR <strong>17.3%</strong> · GA ROAS <strong>2,448.2%</strong> / <strong>피드형(10건):</strong> 열람율 <strong>58.6%</strong> · CTR 16.8% · GA ROAS 1,689.2%</p>
+      <p class="footnote">* <strong>커머셜형(8건):</strong> 열람율 52.7% · CTR <strong>16.8%</strong> · GA ROAS <strong>2,348.1%</strong> / <strong>피드형(10건):</strong> 열람율 <strong>58.6%</strong> · CTR 16.8% · GA ROAS 1,689.2%</p>
     </div>
   </div>
 
@@ -305,7 +305,7 @@
         </table>
       </div>
       <p class="footnote">
-        * <strong>분석 한계 참고:</strong> 6~11월 총 17건 데이터 기준이며, 금요일(1건)·퇴근전후 17시(1건)·카탈로그형(1건) 등 표본이 적은 구간은 추가 테스트로 재현성을 검증할 필요가 있습니다.
+        * <strong>분석 한계 참고:</strong> 6~11월 총 19건 데이터 기준이며, 금요일(1건)·퇴근전후 17시(1건)·카탈로그형(1건) 등 표본이 적은 구간은 추가 테스트로 재현성을 검증할 필요가 있습니다.
       </p>
     </div>
   </div>
@@ -329,6 +329,22 @@ const monthlyData = {
       "<strong>전환 볼륨 견인:</strong> <code>06.27 홈쇼핑 앵콜(커머셜형)</code>이 전환 <strong>10건(CPA 25.2만 원)</strong>으로 가장 높은 모객 효율을 보였습니다.",
       "<strong>매출 견인:</strong> <code>06.01 일본 소도시 모음(피드형)</code>이 전환 7건, GA 매출 <strong>3,757만 원(ROAS 1,487.5%)</strong>으로 가장 큰 매출 비중을 차지했습니다.",
       "<strong>요일·시간대 특이사항:</strong> 3건 모두 오전/점심(11:00~12:00)에 발송되었으며, 열람율은 <code>월요일 12:00(54.80%)</code> > <code>화요일 11:00(53.41%)</code> > <code>토요일 11:00(50.07%)</code> 순이었습니다."
+    ]
+  },
+  "7": {
+    "title": "2026년 7월 카카오 캐러셀 성과 대시보드",
+    "subtitle": "분석 기간: 2026.07.01 ~ 2026.07.31 (총 2건 발송)",
+    "label": "7월",
+    "items": [
+      { "dt": "07.15 (목) 18:30", "day": "목", "time": "18:30", "bucket": "저녁 (19~20시)", "type": "전체", "format": "커머셜형", "tagClass": "tag-green", "name": "BEST 가을 여행🍂얼리버드 특가", "prod": "가을 출발 여행", "sends": 167818, "imp": 90177, "open": 53.73, "clk": 14386, "ctr": 15.95, "cost": 2517270, "gaConv": 9, "gaRev": 60154400 },
+      { "dt": "07.25 (토) 10:45", "day": "토", "time": "10:45", "bucket": "오전/점심 (11~12시)", "type": "전체", "format": "커머셜형", "tagClass": "tag-green", "name": "올 가을, 남다른 일본 속으로🍂", "prod": "일본 소도시 모음", "sends": 167452, "imp": 73511, "open": 43.90, "clk": 10430, "ctr": 14.19, "cost": 2511780, "gaConv": 22, "gaRev": 44418000 }
+    ],
+    "footnote": "* <strong>성과 해석 참고:</strong> 7월 2건 모두 전체·커머셜형으로 발송되었습니다. <code>07.25 일본 소도시</code>는 열람율(43.90%)은 낮았으나 전환 <strong>22건(전체의 71.0%)</strong>을 기록했고, <code>07.15 가을 얼리버드</code>는 객단가(668만 원)가 높아 <strong>6,015만 원(ROAS 2,389.7%)</strong>의 매출을 견인했습니다.",
+    "summary": [
+      "<strong>전체 성과 요약:</strong> 7월 총 2건(전체, 비용 5,029,050원) 기준, 평균 열람율 <strong>48.82%</strong>, 클릭수 <strong>24,816건(CTR 15.16%)</strong>, GA4 직접 예약 <strong>31건</strong>, 전환 매출 <strong>1억 457만 원(GA ROAS 2,079.4%)</strong>을 기록했습니다.",
+      "<strong>전환 볼륨 견인:</strong> <code>07.25 일본 소도시(커머셜형)</code>가 전환 <strong>22건</strong>으로 6~11월 누적 기준 전환수 TOP 2에 진입했습니다.",
+      "<strong>매출 견인:</strong> <code>07.15 가을 얼리버드(커머셜형)</code>가 전환 9건, GA 매출 <strong>6,015만 원(ROAS 2,389.7%)</strong>으로 가장 높은 수익성을 기록했습니다.",
+      "<strong>요일·시간대 특이사항:</strong> <code>목요일 18:30(53.73%)</code>이 <code>토요일 10:45(43.90%)</code> 대비 열람율 +9.83%p, CTR +1.76%p 높았습니다."
     ]
   },
   "8": {
@@ -402,10 +418,10 @@ const monthlyData = {
   }
 };
 
-const allItems = ["6","8","9","10","11"].flatMap(m => monthlyData[m].items);
+const allItems = ["6","7","8","9","10","11"].flatMap(m => monthlyData[m].items);
 monthlyData["all"] = {
   "title": "2026년 6~11월 카카오 캐러셀 성과 대시보드",
-  "subtitle": "분석 기간: 2026.06.01 ~ 2026.11.30 (총 17건 발송 · 누적)",
+  "subtitle": "분석 기간: 2026.06.01 ~ 2026.11.30 (총 19건 발송 · 누적)",
   "label": "6~11월 누적",
   "items": allItems,
   "footnote": "",
@@ -468,8 +484,8 @@ function renderAllExtras() {
     <div class="top5-card"><h3>GA ROAS TOP 5 <span>Top 5 by GA ROAS</span></h3>${renderList(byRoas, 'roas')}</div>
   `;
 
-  const mKeys = ["6","8","9","10","11"];
-  const mLabels = ["6월","8월","9월","10월","11월"];
+  const mKeys = ["6","7","8","9","10","11"];
+  const mLabels = ["6월","7월","8월","9월","10월","11월"];
   const mOpens = mKeys.map(k => {
     const s = monthlyData[k].items.reduce((a,b)=>a+b.sends,0);
     const i = monthlyData[k].items.reduce((a,b)=>a+b.imp,0);
@@ -512,7 +528,7 @@ function renderAllExtras() {
   formatChartInstance = new Chart(document.getElementById('formatChart').getContext('2d'), {
     type: 'bar',
     data: {
-      labels: ['커머셜형 (6건)', '피드형 (10건)', '카탈로그형 (1건)'],
+      labels: ['커머셜형 (8건)', '피드형 (10건)', '카탈로그형 (1건)'],
       datasets: [
         { label: '평균 열람율(%)', data: fData.map(x=>x.open), backgroundColor: '#002554', borderRadius: 6 },
         { label: '노출 대비 CTR(%)', data: fData.map(x=>x.ctr), backgroundColor: '#00a8e8', borderRadius: 6 }
